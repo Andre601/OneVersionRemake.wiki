@@ -5,6 +5,7 @@ The following list contains all supported protocols and what version String is r
 
 | Protocol | Version String |
 | -------- | -------------- |
+| 573      | 1.15           |
 | 498      | 1.14.4         |
 | 490      | 1.14.3         |
 | 485      | 1.14.2         |
@@ -25,4 +26,4 @@ The following list contains all supported protocols and what version String is r
 | 107      | 1.9            |
 | 47       | 1.8            |
 
-In the case that a unsupported version is used will the plugin display `?`.
+In the case that an unsupported version is used will the plugin display `?`.
