@@ -4,7 +4,7 @@ There is however a small exception. And that is with the `{version}` placeholder
 The following list contains all supported protocols and what version String is returned.
 
 | Protocol | Version String |
-| -------- | -------------- |
+|:--------:|:--------------:|
 | 575      | 1.15.1         |
 | 573      | 1.15           |
 | 498      | 1.14.4         |
