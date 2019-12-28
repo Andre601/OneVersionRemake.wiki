@@ -5,6 +5,7 @@ The following list contains all supported protocols and what version String is r
 
 | Protocol | Version String |
 | -------- | -------------- |
+| 575      | 1.15.1         |
 | 573      | 1.15           |
 | 498      | 1.14.4         |
 | 490      | 1.14.3         |
