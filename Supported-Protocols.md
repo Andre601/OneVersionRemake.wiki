@@ -19,6 +19,8 @@ Here is a complete list of all currently supported protocol versions based on th
 
 | Protocol: | Displayed version: |
 |:---------:|:------------------:|
+|    767    |        1.21        |
+|    766    |       1.20.5       |
 |    765    |       1.20.4       |
 |    764    |       1.20.2       |
 |    763    |       1.20.1       |
