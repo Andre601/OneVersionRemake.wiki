@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> # Wiki has been moved
+> You can find it at https://ovr.andre601.ch/protocols
+
 [protocol_versions.json source]: https://codeberg.org/Andre601/website/src/branch/main/docs/oneversionremake/protocol_versions.json
 [versions.json source]: https://codeberg.org/Andre601/website/src/branch/main/docs/oneversionremake/versions.json
 [old versions.json source]: https://github.com/Andre601/OneVersionRemake/blob/master/versions.json
