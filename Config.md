@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> # Wiki has been moved
+> You can find it at https://ovr.andre601.ch/config
+
 [v3.11.0]: https://github.com/Andre601/OneVersionRemake/releases/tag/v3.11.0
 
 [minimessage]: https://docs.adventure.kyori.net/minimessage.html
